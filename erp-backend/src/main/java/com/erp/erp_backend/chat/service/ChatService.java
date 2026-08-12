@@ -1,0 +1,4 @@
+package com.erp.erp_backend.chat.service;
+
+public class ChatService {
+}
